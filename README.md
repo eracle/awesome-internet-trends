@@ -24,6 +24,7 @@
 - [twtData Twitter (X) Trends](https://twtdata.com/twitter-trends/) - Top Twitter (X) topics and hashtags worldwide, updated every hour, with how many locations each one trends in. **Free and open to access.**
 - [TKMetrics TikTok Trends](https://tkmetrics.com/trends/) - Currently trending TikTok videos and popular hashtags with view counts, from public TikTok data. **Free and open to access.**
 - [SnapDataHub Snapchat Trends](https://snapdatahub.com/trending/) - Snapchat Spotlight hashtags and topics ranked by week-over-week growth, updated daily. **Free and open to access.**
+- [IGDataHub Instagram Trends](https://igdatahub.com/instagram-trends/) - Instagram hashtags creators use most and growing fastest, plus accounts gaining and losing the most followers over 7 and 30 days, updated every 6 hours. **Free and open to access.**
 
 ## General Trend Analytics
 - [Exploding Topics](https://explodingtopics.com/) - Discover emerging topics before they go mainstream. **Free and open to access.**
