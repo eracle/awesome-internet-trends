@@ -28,6 +28,7 @@
 ## General Trend Analytics
 - [Exploding Topics](https://explodingtopics.com/) - Discover emerging topics before they go mainstream. **Free and open to access.**
 - [Social Blade](https://socialblade.com/) - Real-time social media stats and analytics for creators and influencers. **Free and open to access.**
+- [B2B Sponsorship Index](https://b2binfluencer.marketing/research/sponsorship-index/) - Compare monthly brand appearances across tracked social posts, newsletters and podcasts, including partner and affiliate mentions. **Free and open to access.**
 - [seodata.dev](https://seodata.dev) - Current Google search volume and related keywords for 50+ countries, to compare demand across countries (20 free lookups a day without an account). **Free and open to access.**
 
 ---
